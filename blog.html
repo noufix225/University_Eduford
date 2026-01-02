@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Blog</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="uni.css">
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  <!-- Pour l'icône avec les trois barres(menu hamburger) et la croix-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Pour les icônes de réseaux sociaux(facebook, Instagram, etc..) --> 
+    </head>
+    <body>
+        <header class="header_blog">
+            <p class="d_title3">Eduford</p>
+            <i class="fa-solid fa-xmark" id="croix" onclick="hideMenu()"></i>
+            <ul class="d_list3">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="hamburger" onclick="showMenu()"></i>
+            <div class="d_blog">
+                <h1>Our Certificate & Online Programs For 2025</h1>
+            </div> 
+            <img src="finissants.png" class="hd_blog_img">
+        </header>
+
+        <navbar class="blog_nav">
+            <div class="div_blog_nav">
+                <div class="nav_img">
+                    <img src="certificate_img.png" class="certi_img">
+                </div>
+                <div class="categories">
+                    <div class="title_catego">
+                        <p>Post Categories</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Business Analytics</p>
+                        <p class="p_numb">21</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Data Science</p>
+                        <p class="p_numb">28</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Machine learning</p>
+                        <p class="p_numb">15</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Computer Science</p>
+                        <p class="p_numb">34</p>
+                    </div>
+                    <div>
+                        <p class="p_text">AutoCAD</p>
+                        <p class="p_numb">42</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Journalism</p>
+                        <p class="p_numb">22</p>
+                    </div>
+                    <div>
+                        <p class="p_text">Commerce</p>
+                        <p class="p_numb">13</p>
+                    </div>
+                </div>                
+            </div>
+        </navbar>
+        
+        <section class="sec_blog">
+            <div>
+            <h1>Our Certificate & Online Programs For 2025</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus.Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus. Nam phonetra viverra affcitur. Sed pailontesqua luctus areu.</p>
+        </div>
+                </section>
+
+        <section class="sec_blog2">
+            <div>
+            <h1>Leave a comment</h1>
+
+            <div class="formu">
+                <input type="text" placeholder="Enter name" required>
+                <input type="email" placeholder="Enter email"  required>
+                <textarea placeholder="Your Comment" rows="6" required></textarea>
+            </div>
+
+            <button type="submit">POST COMMENT</button>
+            </div>
+        </section>
+
+        <footer class="footer_blog">
+            <h1>About Us</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+            <div class="social4">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p>made with Love by Easy Christian</p>
+        </footer>
+        <script>
+            const nav_links = document.getElementById("navlinks");
+
+            function showMenu(){
+                nav_links.style.left = "60%";
+                croix.style.left = "60%";
+            }
+            
+            function hideMenu(){
+                nav_links.style.left = "100%";
+                croix.style.left = "100%";
+            }
+        </script>
+    </body>
+</html>

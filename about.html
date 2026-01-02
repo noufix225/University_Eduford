@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>About</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="uni.css">
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  <!-- Pour l'icône avec les trois barres(menu hamburger) et la croix-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Pour les icônes de réseaux sociaux(facebook, Instagram, etc..) --> 
+    </head>
+    </head>
+    <body>
+        <header class="header_about">
+            <p class="d_title4">Eduford</p>
+            <i class="fa-solid fa-xmark" id="croix" onclick="hideMenu()"></i>
+            <ul class="d_list4">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="hamburger" onclick="showMenu()"></i>
+            <div class="d_about">
+                <h1>About Us</h1>
+            </div> 
+            <img src="finissants.png" class="hd_about_img">
+        </header>
+        <section class="about_sec">
+            <div> 
+                <div class="div_about">
+                    <h1>We are the world's largest university</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit amet nisi non
+                        justo malesuada fermeonum. Donec eget felis dalar. Suspendisso condimentum
+                    vestibulum ex ao cursus. Nam phonetra viverra affcitur. Sed pailontesqua luctus areu,
+                quis finibus nibh luctus mattis.</p>
+                    <label for="exp" class="exp">EXPLORER NOW</label>
+                    <input type="checkbox" id="exp" role="button">
+                </div>
+                <div class="img_about">
+                    <img src="reunion_about.png">
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer_about">
+            <h1>About Us</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+            <div class="social3">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p>made with Love by Easy Christian</p>
+        </footer>
+        <script>
+            const nav_links = document.getElementById("navlinks");
+
+            function showMenu(){
+                nav_links.style.left = "60%";
+                croix.style.left = "60%";
+            }
+            
+            function hideMenu(){
+                nav_links.style.left = "100%";
+                croix.style.left = "100%";
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Contact</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="uni.css">
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  <!-- Pour l'icône avec les trois barres(menu hamburger) et la croix-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Pour les icônes de réseaux sociaux(facebook, Instagram, etc..) --> 
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> <!-- Pour les icônes de contact. -->
+    </head>
+    <body>
+        <header class="header_contact">
+            <p class="d_title5">Eduford</p>
+            <i class="fa-solid fa-xmark" id="croix" onclick="hideMenu()"></i>
+            <ul class="d_list5">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="hamburger" onclick="showMenu()"></i>
+            <div class="d_contact">
+                <h1>Contact Us</h1>
+            </div> 
+            <img src="finissants.png" class="hd_contact_img">
+        </header>
+
+        <navbar class="contact_nav">
+            <a href="Carte_uni.png" class="voir_image">
+                University Localisation
+            </a>
+            <img src="Carte_uni.png" class="map">
+        </navbar>
+
+        <section class="sec_contact">
+            <div class="contacts">
+                <div class="home">
+                    <i class="fa-solid fa-house"></i>
+                    <div>
+                        <h3>Xyz Road, abc Building</h3>
+                        <p>Bangalore, Kamataka, N</p>
+                    </div>
+                </div>
+
+                <div class="phone">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h3>+1 0123456789</h3>
+                        <p>Monday to Saturday 10 Am to 8 Pm</p>
+                    </div>
+                </div>
+
+                <div class="message">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h3>info@easytutorialspro.com</h3>
+                        <p>Email us your query</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formu_contact">
+                <input class="input1"  type="text" placeholder="Enter your name" required>
+                <input type="email" placeholder="Enter email address" required>
+                <input type="text" placeholder="Enter your subject" required>
+                <textarea placeholder="Message" rows="9" required></textarea>
+                <button type="submit">Send Message</button>
+            </div>
+        </section>
+
+        <footer class="footer_contact">
+            <h1>About Us</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+            <div class="social5">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p>made with Love by Easy Christian</p>
+        </footer>
+        <script>
+            const nav_links = document.getElementById("navlinks");
+
+            function showMenu(){
+                nav_links.style.left = "60%";
+                croix.style.left = "60%";
+            }
+            
+            function hideMenu(){
+                nav_links.style.left = "100%";
+                croix.style.left = "100%";
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Présentation de l'université Eduford</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="uni.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  <!-- Pour l'icône avec les trois barres(menu hamburger) et la croix-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Pour les icônes de réseaux sociaux(facebook, Instagram, etc..) --> 
+    </head>
+    <body>
+        <header>
+            <p class="d_title">Eduford</p>
+            <i class="fa-solid fa-xmark" id="croix" onclick="hideMenu()"></i>
+            <ul class="d_list" id="navlinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="hamburger" onclick="showMenu()"></i>
+            <!--
+            <div class="menu-mobile" id="menuMobile">
+                <i id="close-menu" class="fa-solid fa-xmark"></i>
+                <ul class="list_menu-mobile">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="">ABOUT</a></li>
+                    <li><a href="">COURSE</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>-->
+            <div class="d_uni">
+                <h1>World's Biggest University</h1>
+                <p>Here, We provide everything you need to turn your dream and vision into reality.
+                    Be authentic and we will transform you in something better.
+                </p>
+                <label for="parcours" class="parcours">Visit Us to Know More</label>
+                <input type="checkbox" id="parcours" role="button">
+            </div> 
+            <img src="Enter.png" class="hd_img">
+        </header>
+        <nav class="navbar">
+            <div class="d_nav_title">
+                <h1>Courses We Offer</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="cours">
+                <div>
+                    <h2>Intermediate</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.
+                    </p>
+                </div>
+                <div>
+                    <h2>Degree</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.</p>
+                </div>
+                <div>
+                    <h2>Post Graduation</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.</p>
+                </div>
+            </div>
+        </nav>
+        <section class="sec1">
+            <div class="d_sec1_title">
+                <h1>Our Global campus</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div> 
+            <div class="campus">
+                <div>
+                    <p>LONDON</p>
+                    <img src="building1.png" class="bld1">
+                </div>
+                <div>
+                    <p>NEW YORK</p>
+                    <img src="building2.png" class="bld2">
+                </div>
+                <div>
+                    <p>WASHINGTON</p>
+                    <img src="building3.png" class="bld3">
+                </div>
+            </div>
+        </section>
+
+        <section class="sec2">
+            <div class="d_sec2_title">
+                <h1>Our Facilities</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div> 
+            <div class="facilitie">
+                <div>
+                    <img src="faci1.png" class="f1">
+                    <h2>World Class Library</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+                <div>
+                    <img src="faci2.png" class="f2">
+                    <h2>Largest Play Ground</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+                <div>
+                    <img src="faci3.png" class="f3">
+                    <h2>Tasty and Healthy Food</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+            </div>
+        </section>
+        <section class="sec3">
+            <div class="d_sec3_title">
+                <h1>What Our Students Says</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="testimonies">
+                <div class="testimo1">
+                    <div class="testi1">
+                        <img src="student1.png">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+                    </div>
+                    <div class="testi_eva1">
+                        <h3>Justin Traore</h3>
+                        <div class="rating1">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimo2">
+                    <div class="testi2">
+                        <img src="student2.png">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+                    </div>
+                    <div class="testi_eva2">
+                        <h3>Christine Yace</h3>
+                        <div class="rating2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sec4">
+            <div class="for_sec4">
+                <img src="réunion.png">
+                <h1>Enroll for Our Various Online Courses Anywhere From The World</h1>
+                <label for="contact" class="contact">CONTACT US</label>
+                <input type="checkbox" id="contact" role="button">
+            </div>
+        </section>
+        <footer>
+            <h1>About Us</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+            <div class="social">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p>made with Love by Easy Christian</p>
+        </footer>
+
+        <script>
+            const nav_links = document.getElementById("navlinks");
+
+            function showMenu(){
+                nav_links.style.left = "60%";
+                croix.style.left = "60%";
+            }
+            
+            function hideMenu(){
+                nav_links.style.left = "100%";
+                croix.style.left = "100%";
+            }
+        </script>
+    </body>
+</html>

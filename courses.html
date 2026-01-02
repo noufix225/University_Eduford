@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width, initial-scale=1.0">
+        <title>Courses</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="uni.css">
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">  <!-- Pour l'icône avec les trois barres(menu hamburger) et la croix-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> <!-- Pour les icônes de réseaux sociaux(facebook, Instagram, etc..) --> 
+    </head>
+    <body>
+        <header class="header_courses">
+            <p class="d_title2">Eduford</p>
+            <i class="fa-solid fa-xmark" id="croix" onclick="hideMenu()"></i>
+            <ul class="d_list2">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="courses.html">COURSE</a></li>
+                <li><a href="blog.html">BLOG</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+            <i class="fa-solid fa-bars" id="hamburger" onclick="showMenu()"></i>
+            <div class="d_cours">
+                <h1>Our Courses</h1>
+            </div> 
+            <img src="finissants.png" class="hdc_img">
+        </header>
+
+        <nav class="navbar2">
+            <div class="d_nav_title2">
+                <h1>Courses We Offer</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="cours2">
+                <div>
+                    <h2>Intermediate</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.
+                    </p>
+                </div>
+                <div>
+                    <h2>Degree</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.</p>
+                </div>
+                <div>
+                    <h2>Post Graduation</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                        ut. Maecenas ut venenatis ex, et dapibus purus Donec sit.</p>
+                </div>
+            </div>
+        </nav>
+
+        <section class="sec1_cour">
+            <div class="d_sec2_title2">
+                <h1>Our Facilities</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div> 
+            <div class="facilitie2">
+                <div>
+                    <img src="faci1.png" class="f1">
+                    <h2>World Class Library</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+                <div>
+                    <img src="faci2.png" class="f2">
+                    <h2>Largest Play Ground</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+                <div>
+                    <img src="faci3.png" class="f3">
+                    <h2>Tasty and Healthy Food</h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                        Pelientesque aliquet turpis nulla.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer_cours">
+            <h1>About Us</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.Pelientesque aliquet turpis nulla, eleifend faucibus est sollicitudin
+                ut. Maecenas ut venenatis ex, et dapibus purus.</p>
+            <div class="social2">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+            <p>made with Love by Easy Christian</p>
+        </footer>
+        <script>
+            const nav_links = document.getElementById("navlinks");
+
+            function showMenu(){
+                nav_links.style.left = "60%";
+                croix.style.left = "60%";
+            }
+            
+            function hideMenu(){
+                nav_links.style.left = "100%";
+                croix.style.left = "100%";
+            }
+        </script>
+    </body>
+</html>
